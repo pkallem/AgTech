@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="AgTech: Field sensors to farm insight">
+  <rect width="1200" height="300" rx="20" fill="#0f3d2e"/>
+  <g fill="none" stroke="#41bf52" stroke-width="2">
+    <circle cx="1040" cy="150" r="50" opacity=".8"/><circle cx="1040" cy="150" r="95" opacity=".45"/><circle cx="1040" cy="150" r="140" opacity=".2"/>
+  </g>
+  <rect x="80" y="80" width="60" height="6" fill="#41bf52"/>
+  <text x="80" y="175" font-family="Helvetica, Arial, sans-serif" font-size="80" font-weight="700" fill="#fff">AgTech</text>
+  <text x="80" y="225" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#41bf52">Field sensors to farm insight</text>
+</svg>
